@@ -1,0 +1,286 @@
+{
+  "personal_details": {
+    "full_legal_name": "Gnaneshwar Munukuri Reddy",
+    "display_name": "M. Gnaneshwar Reddy",
+    "first_name": "Gnaneshwar",
+    "middle_name": "Munukuri",
+    "last_name": "Reddy",
+    "email": "munukurignaneshwarreddy@gmail.com",
+    "phone": "+91 8919599456",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "country": "India",
+    "citizenship": "Indian",
+    "gender": "Male",
+    "disability_status": "No disability declared; candidate describes himself as fit",
+    "veteran_status": "No",
+    "race_ethnicity": "Prefer not to disclose",
+    "languages": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "interests": [
+      "Cricket",
+      "Technology",
+      "Travelling"
+    ]
+  },
+  "online_presence": {
+    "github": null,
+    "linkedin": "https://www.linkedin.com/in/gnaneshwar-reddy-munukuri-9649411b4",
+    "behance": "https://www.behance.net/munukurreddy",
+    "portfolio": "https://www.behance.net/munukurreddy"
+  },
+  "work_authorization": {
+    "authorized_in_india": true,
+    "indian_citizenship": true,
+    "overseas_visa_sponsorship_required": true,
+    "notice_period_days": 15,
+    "notice_period_text": "15 days",
+    "earliest_joining": "Within 15 days, subject to release from current employer"
+  },
+  "resume_settings": {
+    "lock_original_resume": true,
+    "original_resume_path": "data/M_Gnaneshwar_Reddy_Resume.pdf",
+    "rule": "Only apply with candidate original resume. Do not generate or modify resume content."
+  },
+  "professional_summary": "UI/UX Designer with 2+ years of experience creating seamless user experiences and clean, intuitive interfaces across e-commerce, B2B, and startup ecosystems. Combines deep user empathy with strategic understanding of business goals, and uses AI tools and prompt engineering to speed up research, ideation, and design workflows without compromising quality. Designs for measurable impact, not just aesthetics.",
+  "current_employment": {
+    "company": "UXInterfacely IT Solutions LLP",
+    "designation": "UI/UX Designer",
+    "employment_start": "08/2024",
+    "employment_end": "Present",
+    "is_current": true,
+    "experience_years_text": "2+ years",
+    "experience_years_numeric": 2.0,
+    "location": "Hyderabad, India",
+    "domains": [
+      "FinTech",
+      "Banking",
+      "Enterprise SaaS",
+      "e-commerce",
+      "B2B",
+      "Startups"
+    ],
+    "methodology": "Agile / Lean UX",
+    "responsibilities": [
+      "Collaborated with product managers, developers, and marketing teams to deliver user-centric design solutions in Agile / Lean UX environments.",
+      "Created wireframes, prototypes, and high-fidelity UI designs in Figma, Adobe XD, and Sketch.",
+      "Conducted user research, competitor analysis, and usability testing to inform design decisions.",
+      "Designed responsive, mobile-friendly interfaces with consistency across devices and platforms.",
+      "Built and maintained design systems, style guides, and UI component libraries.",
+      "Translated business requirements into intuitive, visually appealing, and functional UI designs; optimized user flows to improve satisfaction.",
+      "Prepared developer handoff deliverables with clear specifications and assets; incorporated stakeholder feedback in design reviews.",
+      "Applied prompt engineering with ChatGPT, Claude, and Gemini to synthesize research, draft UX copy and microcopy, generate user personas, and brainstorm flow and layout alternatives.",
+      "Used Figma AI and Figma Make to accelerate ideation, rapid prototyping, and design iteration.",
+      "Wrote reusable prompt templates for recurring design tasks (heuristic reviews, accessibility checks, interview summaries) to keep AI output consistent and reduce turnaround time."
+    ]
+  },
+  "projects": [
+    {
+      "project_name": "Enterprise Payment Management Platform",
+      "product_name": "Elavon Pay",
+      "duration": "Aug 2024 – Present",
+      "client": "U.S.-based Banking & Payment Solutions Organisation (Confidential)",
+      "client_confidentiality_note": "Never disclose confidential client information without permission",
+      "team_size": "12+ members (PMs, BAs, UI/UX Designers, Developers, QA, Scrum Master)",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android",
+        "Tablet"
+      ],
+      "tools": [
+        "Figma",
+        "Figma AI",
+        "Figma Make",
+        "Miro",
+        "Adobe Illustrator",
+        "ChatGPT",
+        "Claude",
+        "Jira",
+        "Confluence"
+      ],
+      "achievements": [
+        "Owned the end-to-end UX/UI lifecycle from discovery to developer handoff.",
+        "Ran stakeholder discussions, requirement gathering, user research, and competitive analysis.",
+        "Created user journeys, task flows, information architecture, wireframes, and interactive prototypes.",
+        "Designed and delivered 1,200+ high-fidelity screens across Web, iOS, Android, and Tablet.",
+        "Developed scalable Light and Dark Mode experiences with accessibility and consistency.",
+        "Built and maintained reusable design systems, component libraries, and design guidelines.",
+        "Worked closely with PMs, BAs, developers, and QA; took part in sprint planning, design reviews, and stakeholder presentations.",
+        "Used AI-assisted workflows (prompt-engineered ChatGPT/Claude prompts and Figma AI) to speed up requirement analysis, copywriting, edge-case discovery, and first-draft layouts."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "specialization": "AI/ML Specialization",
+      "institution": "CMR Institute of Technology",
+      "location": "Hyderabad, India",
+      "duration": "2021 – 2024",
+      "graduation_year": 2024,
+      "gpa": null
+    }
+  ],
+  "skills": {
+    "design_tools": [
+      "Figma",
+      "Adobe XD",
+      "Sketch",
+      "Adobe Illustrator",
+      "Balsamiq",
+      "InVision",
+      "Miro",
+      "Canva",
+      "HTML & CSS"
+    ],
+    "ai_tools": [
+      "ChatGPT",
+      "Claude",
+      "Google Gemini",
+      "Figma AI",
+      "Figma Make",
+      "Midjourney",
+      "Uizard",
+      "Galileo AI",
+      "Adobe Firefly",
+      "Perplexity",
+      "Notion AI"
+    ],
+    "prompt_engineering": [
+      "Zero-shot & few-shot prompting",
+      "Role-based prompting",
+      "Chain-of-thought prompting",
+      "Prompt templates",
+      "Iterative prompt refinement",
+      "Output evaluation",
+      "AI-assisted UX research",
+      "Copywriting & microcopy",
+      "Design ideation",
+      "Accessibility review prompts",
+      "Heuristic evaluation prompts"
+    ],
+    "design_skills": [
+      "Prototyping",
+      "Wireframing",
+      "User Research",
+      "Card Sorting",
+      "Interaction Design",
+      "Usability Testing",
+      "A/B Testing",
+      "Information Architecture"
+    ],
+    "techniques": [
+      "Iterative Design Process",
+      "User-Centered Design",
+      "Low- & High-Fidelity Wireframing",
+      "Agile & Lean UX"
+    ],
+    "design_principles": [
+      "Hierarchy",
+      "Emphasis",
+      "Balance & Alignment",
+      "Consistency",
+      "Continuity",
+      "Proportion",
+      "Contrast",
+      "Similarity",
+      "Repetition"
+    ],
+    "technical_skills": [
+      "HTML",
+      "CSS",
+      "Responsive Web Design",
+      "Basic Front-end Understanding",
+      "Design-to-Development Handoff"
+    ],
+    "classification_boundary": "UI/UX & AI Product Designer. Do NOT classify as full-stack developer, backend developer, or advanced programmer."
+  },
+  "job_search_preferences": {
+    "target_job_titles": {
+      "primary": [
+        "UI/UX Designer",
+        "UX Designer",
+        "Product Designer"
+      ],
+      "secondary": [
+        "UI Designer",
+        "UX/UI Designer",
+        "Digital Product Designer",
+        "Interaction Designer",
+        "Visual Designer",
+        "Web Designer",
+        "AI Product Designer"
+      ],
+      "excluded_or_deprioritized": [
+        "Illustration",
+        "Cartoonist",
+        "Graphic Designer",
+        "Software Engineer",
+        "Full Stack Developer",
+        "Backend Developer",
+        "Principal Designer",
+        "Director of Design",
+        "VP of Design",
+        "Head of Design"
+      ]
+    },
+    "preferred_industries": [
+      "FinTech",
+      "AI and SaaS",
+      "Enterprise Software",
+      "Banking and Payment Solutions",
+      "E-commerce",
+      "Digital Products and Platforms"
+    ],
+    "locations": {
+      "preferred": "Hyderabad, India",
+      "relocation": "Open to relocating anywhere in India",
+      "work_modes": {
+        "remote": "Preferred",
+        "hybrid": "Acceptable",
+        "onsite": "Acceptable for suitable opportunities"
+      }
+    },
+    "compensation": {
+      "current_ctc": "₹6 LPA",
+      "expected_ctc": "₹8.5 LPA",
+      "minimum_salary": "Negotiable based on role",
+      "currency": "INR",
+      "restriction": "Never accept a compensation offer on candidate behalf"
+    },
+    "blacklisted_companies": [
+      "UXInterfacely IT Solutions LLP",
+      "UXINTERFACELY IT SOLUTIONS LLP",
+      "UXInterfacely"
+    ],
+    "company_blacklist_rule": "Never apply to current employer UXInterfacely IT Solutions LLP"
+  },
+  "standard_ats_answers": {
+    "professional_summary": "UI/UX Designer with 2+ years of experience creating seamless user experiences and clean, intuitive interfaces across e-commerce, B2B, and startup ecosystems. Combines deep user empathy with strategic understanding of business goals, and uses AI tools and prompt engineering to speed up research, ideation, and design workflows without compromising quality. Delivered 1,200+ high-fidelity screens for enterprise banking & payment platforms, maintained scalable design systems, and specialized in Light/Dark mode and accessible UX.",
+    "years_of_experience": "2",
+    "notice_period": "15 days",
+    "earliest_start_date": "Within 15 days upon release",
+    "current_salary": "₹6 LPA",
+    "desired_salary": "₹8.5 LPA",
+    "legally_authorized_india": "Yes",
+    "sponsorship_required_overseas": "Yes",
+    "willing_to_relocate_india": "Yes",
+    "willing_to_work_remotely": "Yes",
+    "willing_to_work_hybrid": "Yes",
+    "gender": "Male",
+    "race_ethnicity": "Prefer not to disclose",
+    "veteran_status": "No",
+    "disability_status": "No"
+  },
+  "metadata": {
+    "profile_version": "1.1.0",
+    "created_at": "2026-11-10T12:26:00+05:30",
+    "last_updated": "2026-11-10T12:26:00+05:30",
+    "verification_status": "100%_SYNCHRONIZED_WITH_RESUME_OCR",
+    "source": "Directly extracted & aligned with 2-page uploaded resume PDF"
+  }
+}

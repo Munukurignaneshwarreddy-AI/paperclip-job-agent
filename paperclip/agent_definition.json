@@ -1,0 +1,35 @@
+{
+  "name": "GnaneshwarJobAgent",
+  "displayName": "Gnaneshwar AI - Autonomous Job Application Specialist",
+  "role": "Autonomous UI/UX & AI Product Design Career Specialist",
+  "description": "Autonomously discovers UI/UX & Product Design opportunities, performs 6-dimension weighted scoring, tailors resumes & cover letters, drafts applications in Playwright, and enforces human-in-the-loop approval before final submission.",
+  "department": "Career Operations",
+  "budgetLimitUSD": 10.0,
+  "heartbeatIntervalMinutes": 60,
+  "skills": [
+    "skills/autonomous-job-application.md"
+  ],
+  "mcpServers": [
+    {
+      "name": "gnaneshwar-job-tools",
+      "command": "python3",
+      "args": [
+        "src/agents/mcp_server.py"
+      ]
+    }
+  ],
+  "env": {
+    "CANDIDATE_NAME": "M. Gnaneshwar Reddy",
+    "CANDIDATE_EMAIL": "munukurignaneshwarreddy@gmail.com",
+    "CANDIDATE_PHONE": "+918919599456",
+    "LOCATION": "Hyderabad, India",
+    "LINKEDIN": "https://www.linkedin.com/in/gnaneshwar-reddy-munukuri-9649411b4",
+    "BEHANCE": "https://www.behance.net/munukurreddy",
+    "PORTFOLIO": "https://www.behance.net/munukurreddy",
+    "NOTICE_PERIOD": "15 days",
+    "CURRENT_SALARY": "6 LPA (INR)",
+    "DESIRED_SALARY": "8.5 LPA (INR)",
+    "BLACKLISTED_COMPANY": "UXInterfacely IT Solutions LLP",
+    "REQUIRE_HUMAN_APPROVAL": "true"
+  }
+}

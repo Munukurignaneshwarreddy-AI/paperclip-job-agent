@@ -1,0 +1,21 @@
+{
+  "run_timestamp": "2026-11-11T07:13:55.906251",
+  "date": "2026-11-11",
+  "portals_scanned": 16,
+  "total_new_indexed": 20,
+  "total_refreshed": 7,
+  "tier1_high_matches": 1,
+  "tier2_good_matches": 14,
+  "drafts_prepared": 1,
+  "top_actionable_jobs": [
+    {
+      "id": "job_9d2cf1c370b7",
+      "company": "BitGo",
+      "title": "Product Designer - India",
+      "portal": "greenhouse",
+      "score": 94,
+      "status": "Submitted",
+      "url": "https://job-boards.greenhouse.io/bitgo/jobs/8397753002"
+    }
+  ]
+}

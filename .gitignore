@@ -1,0 +1,24 @@
+# Python & Virtualenv
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Environment & Secrets (Keep private, use .env.example)
+.env
+*.pem
+*.key
+*.secret.json
+*.db-wal
+*.db-shm
+
+# Runtime logs & temporary OTP files
+data/otp_input.txt
+*.log
+.DS_Store
+.AppleDouble
+.LSOverride

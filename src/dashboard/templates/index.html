@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gnaneshwar AI • Autonomous Job Search & Application Platform</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">GN</div>
+                <div class="brand-text">
+                    <h2>Gnaneshwar AI</h2>
+                    <span class="subtext">Career Agent • Paperclip OS</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <button class="nav-item active" data-tab="overview">
+                    <span class="icon">📊</span>
+                    <span>Overview</span>
+                </button>
+                <button class="nav-item" data-tab="approval">
+                    <span class="icon">🛡️</span>
+                    <span>Approval Center</span>
+                    <span class="badge" id="approval-badge">0</span>
+                </button>
+                <button class="nav-item" data-tab="discovery">
+                    <span class="icon">🔍</span>
+                    <span>Job Discovery</span>
+                </button>
+                <button class="nav-item" data-tab="applications">
+                    <span class="icon">📋</span>
+                    <span>Applications</span>
+                </button>
+                <button class="nav-item" data-tab="profile">
+                    <span class="icon">👤</span>
+                    <span>Candidate Profile</span>
+                </button>
+                <button class="nav-item" data-tab="reports">
+                    <span class="icon">📈</span>
+                    <span>Daily Reports</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-pill">
+                    <div class="avatar">MR</div>
+                    <div class="user-info">
+                        <strong>M. Gnaneshwar Reddy</strong>
+                        <span>UI/UX & AI Designer</span>
+                    </div>
+                </div>
+                <button id="theme-toggle" class="theme-btn" title="Toggle Theme">🌓</button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header Bar -->
+            <header class="top-bar">
+                <div class="page-title">
+                    <h1 id="current-tab-title">Overview</h1>
+                    <p id="current-tab-desc">Autonomous candidate orchestration & performance metrics</p>
+                </div>
+                <div class="top-actions">
+                    <button class="btn btn-secondary" id="btn-trigger-discovery">⚡ Discover Jobs</button>
+                    <button class="btn btn-primary" id="btn-run-heartbeat">▶ Run Agent Heartbeat</button>
+                </div>
+            </header>
+
+            <!-- Dynamic Tab Content Views -->
+            <div class="content-body">
+                <!-- TAB 1: OVERVIEW -->
+                <section id="tab-overview" class="tab-pane active">
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <span class="metric-label">Discovered Jobs</span>
+                            <h2 class="metric-value" id="stat-total">0</h2>
+                            <span class="metric-hint">Across Greenhouse, RemoteOK, WWR</span>
+                        </div>
+                        <div class="metric-card highlight-green">
+                            <span class="metric-label">Good & Excellent Matches</span>
+                            <h2 class="metric-value" id="stat-good">0</h2>
+                            <span class="metric-hint">Score ≥ 70% threshold</span>
+                        </div>
+                        <div class="metric-card highlight-amber">
+                            <span class="metric-label">Awaiting Your Approval</span>
+                            <h2 class="metric-value" id="stat-awaiting">0</h2>
+                            <span class="metric-hint">Drafts ready for 1-click review</span>
+                        </div>
+                        <div class="metric-card highlight-blue">
+                            <span class="metric-label">Applications Submitted</span>
+                            <h2 class="metric-value" id="stat-applied">0</h2>
+                            <span class="metric-hint">Confirmed with audit logs</span>
+                        </div>
+                    </div>
+
+                    <div class="section-card">
+                        <div class="card-header">
+                            <h3>🔥 Top Matched Opportunities for Gnaneshwar</h3>
+                            <span class="tag">6-Dimension Weighted Alignment</span>
+                        </div>
+                        <div class="table-container">
+                            <table class="data-table" id="top-matches-table">
+                                <thead>
+                                    <tr>
+                                        <th>Role & Company</th>
+                                        <th>Location / Mode</th>
+                                        <th>Match Score</th>
+                                        <th>Match Tier</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Dynamic rows -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 2: APPROVAL CENTER -->
+                <section id="tab-approval" class="tab-pane">
+                    <div class="banner info-banner">
+                        <div class="banner-icon">🛡️</div>
+                        <div class="banner-content">
+                            <strong>Mandatory Human-in-the-Loop Security Gate</strong>
+                            <p>No job application is ever submitted to an employer portal without your explicit sign-off. Review prepared resumes, tailored summaries, and form values below before approving.</p>
+                        </div>
+                    </div>
+
+                    <div id="approval-cards-container" class="cards-grid">
+                        <!-- Dynamic approval cards -->
+                    </div>
+                </section>
+
+                <!-- TAB 3: JOB DISCOVERY -->
+                <section id="tab-discovery" class="tab-pane">
+                    <div class="filter-bar">
+                        <input type="text" id="search-input" class="search-box" placeholder="Search by job title, company, or skill (e.g., Figma, FinTech)...">
+                        <select id="status-filter" class="select-box">
+                            <option value="">All Statuses</option>
+                            <option value="Discovered">Discovered</option>
+                            <option value="Under Review">Under Review</option>
+                            <option value="Excellent Match">Excellent Match</option>
+                            <option value="Awaiting Approval">Awaiting Approval</option>
+                            <option value="Applied">Applied</option>
+                        </select>
+                        <select id="score-filter" class="select-box">
+                            <option value="">All Scores</option>
+                            <option value="85">Excellent (≥ 85%)</option>
+                            <option value="70">Good (≥ 70%)</option>
+                            <option value="55">Possible (≥ 55%)</option>
+                        </select>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="data-table" id="discovery-table">
+                            <thead>
+                                <tr>
+                                    <th>Match</th>
+                                    <th>Title & Company</th>
+                                    <th>Location</th>
+                                    <th>Portal</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Dynamic rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- TAB 4: APPLICATION MANAGEMENT -->
+                <section id="tab-applications" class="tab-pane">
+                    <div class="section-card">
+                        <div class="card-header">
+                            <h3>📋 Application Lifecycle Tracker</h3>
+                            <span class="subtext">Tracks discovery, drafting, submission, and recruiter responses</span>
+                        </div>
+                        <div class="table-container">
+                            <table class="data-table" id="tracker-table">
+                                <thead>
+                                    <tr>
+                                        <th>Company</th>
+                                        <th>Role</th>
+                                        <th>Status</th>
+                                        <th>Resume PDF</th>
+                                        <th>Date Updated</th>
+                                        <th>Next Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Dynamic rows -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 5: CANDIDATE PROFILE -->
+                <section id="tab-profile" class="tab-pane">
+                    <div class="profile-layout">
+                        <div class="profile-card">
+                            <div class="profile-header">
+                                <div class="large-avatar">MR</div>
+                                <div>
+                                    <h2 id="p-name">M. Gnaneshwar Reddy</h2>
+                                    <p id="p-title" class="subtext">UI/UX Designer • 2+ Years Experience</p>
+                                    <p id="p-contact" class="contact-links"></p>
+                                </div>
+                            </div>
+                            <div class="profile-section">
+                                <h4>Professional Summary</h4>
+                                <p id="p-summary" class="summary-text"></p>
+                            </div>
+                            <div class="profile-section">
+                                <h4>Featured Enterprise Project</h4>
+                                <div class="project-box">
+                                    <strong>Enterprise Payment Management Platform (Elavon Pay)</strong>
+                                    <p>Designed and delivered 1,200+ high-fidelity screens across Web, iOS, Android, and Tablet for confidential US banking platform. Maintained Light/Dark mode design systems and integrated AI prompt workflows.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="profile-sidebar">
+                            <div class="section-card">
+                                <h4>Job Search Boundaries</h4>
+                                <ul class="info-list" id="p-prefs">
+                                    <!-- Dynamic preferences -->
+                                </ul>
+                            </div>
+                            <div class="section-card">
+                                <h4>Design & AI Toolkit</h4>
+                                <div class="tags-cloud" id="p-skills">
+                                    <!-- Dynamic skill tags -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 6: REPORTS -->
+                <section id="tab-reports" class="tab-pane">
+                    <div class="section-card">
+                        <div class="card-header">
+                            <h3>📊 Daily Job Search & Audit Report</h3>
+                            <button class="btn btn-secondary" id="btn-download-csv">📥 Download Audit CSV</button>
+                        </div>
+                        <div id="report-summary-box" class="report-box">
+                            <!-- Dynamic summary -->
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Review & Approval Modal -->
+    <div id="approval-modal" class="modal-backdrop hidden">
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <div>
+                    <h3 id="modal-job-title">Job Title</h3>
+                    <span id="modal-company" class="subtext">Company Name</span>
+                </div>
+                <button class="close-btn" id="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-cols">
+                    <div class="modal-col">
+                        <h4>Form Preview & Candidate Details</h4>
+                        <div class="details-box" id="modal-form-preview"></div>
+                        
+                        <h4 style="margin-top: 15px;">Tailored Cover Letter</h4>
+                        <textarea id="modal-cover-text" class="cover-textarea" rows="8"></textarea>
+                    </div>
+                    <div class="modal-col">
+                        <h4>6-Dimension Match Score</h4>
+                        <div class="score-card" id="modal-score-card"></div>
+                        
+                        <h4 style="margin-top: 15px;">Tailored ATS Resume</h4>
+                        <div class="file-card">
+                            <span class="file-icon">📄</span>
+                            <span id="modal-resume-filename">resume.pdf</span>
+                            <a id="modal-resume-link" href="#" target="_blank" class="btn btn-sm btn-secondary">Download PDF</a>
+                        </div>
+                        
+                        <div id="modal-screenshot-container" style="margin-top: 15px;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-danger" id="modal-btn-reject">✕ Reject Opportunity</button>
+                <button class="btn btn-success" id="modal-btn-approve">✓ Approve & Submit Application</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

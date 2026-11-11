@@ -1,0 +1,73 @@
+{
+  "target_roles": [
+    "UI/UX Designer",
+    "UX Designer",
+    "Product Designer",
+    "UI Designer",
+    "UX/UI Designer",
+    "Digital Product Designer",
+    "Interaction Designer",
+    "Visual Designer",
+    "Web Designer",
+    "AI Product Designer"
+  ],
+  "experience_level": {
+    "min_years": 1,
+    "max_years": 4,
+    "candidate_years": 2.0
+  },
+  "industries": [
+    "FinTech",
+    "AI and SaaS",
+    "Enterprise Software",
+    "Banking and Payment Solutions",
+    "E-commerce",
+    "Digital Products and Platforms"
+  ],
+  "locations": {
+    "preferred_city": "Hyderabad",
+    "country": "India",
+    "relocation_allowed": true,
+    "remote_allowed": true,
+    "hybrid_allowed": true
+  },
+  "salary": {
+    "current_lpa": 6.0,
+    "expected_lpa": 8.5,
+    "minimum_lpa": 6.5,
+    "currency": "INR",
+    "auto_accept_offers": false
+  },
+  "scoring_weights": {
+    "skills_match": 0.30,
+    "experience_match": 0.20,
+    "responsibilities_match": 0.20,
+    "location_work_mode": 0.10,
+    "compensation": 0.10,
+    "industry_relevance": 0.10
+  },
+  "thresholds": {
+    "excellent_match_min": 85,
+    "good_match_min": 70,
+    "possible_match_min": 55,
+    "auto_apply_min_score": 75,
+    "require_human_approval": true
+  },
+  "blacklist": {
+    "companies": [
+      "UXINTERFACELY IT SOLUTIONS LLP",
+      "UXINTERFACELY"
+    ],
+    "titles": [
+      "Principal",
+      "Staff Designer",
+      "Director",
+      "VP",
+      "Head of Design",
+      "Software Engineer",
+      "Full Stack",
+      "Backend Developer",
+      "DevOps"
+    ]
+  }
+}
