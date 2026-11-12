@@ -1,0 +1,30 @@
+{
+  "run_timestamp": "2026-11-12T08:10:22.698578",
+  "date": "2026-11-12",
+  "portals_scanned": 16,
+  "total_new_indexed": 41,
+  "total_refreshed": 313,
+  "tier1_high_matches": 2,
+  "tier2_good_matches": 10,
+  "drafts_prepared": 2,
+  "top_actionable_jobs": [
+    {
+      "id": "gh_figma_5711913004",
+      "company": "Figma",
+      "title": "Product Designer, AI Models",
+      "portal": "greenhouse",
+      "score": 98,
+      "status": "Submitted",
+      "url": "https://job-boards.greenhouse.io/figma/jobs/5711913004"
+    },
+    {
+      "id": "gh_inmobi_8076355",
+      "company": "InMobi",
+      "title": "Lead UX Designer",
+      "portal": "greenhouse",
+      "score": 92,
+      "status": "Submitted",
+      "url": "https://job-boards.greenhouse.io/inmobi/jobs/8076355"
+    }
+  ]
+}
