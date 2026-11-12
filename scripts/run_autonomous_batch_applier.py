@@ -60,6 +60,16 @@ def apply_greenhouse_job(job, page):
     title = job.get("job_title")
     job_url = job.get("job_url")
 
+    # Normalize Greenhouse URLs
+    if "boards.greenhouse.io" in job_url:
+        m = re.search(r'boards\.greenhouse\.io/([^/]+)/jobs/(\d+)', job_url)
+        if m:
+            job_url = f"https://job-boards.greenhouse.io/{m.group(1)}/jobs/{m.group(2)}"
+    elif "gh_jid=" in job_url and "stripe" in job_url.lower():
+        m = re.search(r'gh_jid=(\d+)', job_url)
+        if m:
+            job_url = f"https://job-boards.greenhouse.io/stripe/jobs/{m.group(1)}"
+
     print(f"\n==================================================================")
     print(f"🚀 INITIATING APPLICATION: {company} — {title}")
     print(f"URL: {job_url}")
@@ -123,9 +133,9 @@ def apply_greenhouse_job(job, page):
             page.keyboard.press("Enter")
 
     # 6. Resume
-    file_input = page.locator('input[type="file"]')
-    if file_input.is_visible() or file_input.count() > 0:
-        file_input.first.set_input_files(resume_path)
+    file_input = page.locator('#resume, input[type="file"]').first
+    if file_input.count() > 0:
+        file_input.set_input_files(resume_path)
         print("✓ Resume attached:", os.path.basename(resume_path))
         time.sleep(5)
         try:
@@ -153,6 +163,36 @@ def apply_greenhouse_job(job, page):
                 inp.fill(candidate["expected_ctc"])
             elif "notice" in combined:
                 inp.fill(candidate["notice_period"])
+            elif "intend to work" in combined or "where do you" in combined:
+                inp.fill("Hyderabad, India / Remote")
+
+    # 8. React-Select Dropdown Helper
+    def select_react_dropdown(locator_str, option_text):
+        try:
+            el = page.locator(locator_str).first
+            if el.is_visible():
+                el.click()
+                time.sleep(0.5)
+                opt = page.locator(f'[id*="react-select-"][id*="-option"]:has-text("{option_text}")').first
+                if opt.is_visible():
+                    opt.click()
+                    print(f"✓ Selected '{option_text}' for {locator_str}")
+                else:
+                    el.fill(option_text)
+                    time.sleep(0.5)
+                    page.keyboard.press("Enter")
+        except Exception:
+            pass
+
+    # Generic custom questions for authorization, previous employment, location
+    select_react_dropdown('input[id*="14653575004"], [id*="authorized"]', "Yes")
+    select_react_dropdown('input[id*="14653576004"], [id*="worked_for"]', "No")
+    select_react_dropdown('[id*="sponsorship"]', "No")
+    select_react_dropdown('[id*="country"]:not(#country)', "India")
+
+    # Specific Figma question input
+    if page.locator('#question_14653573004').is_visible() and not page.locator('#question_14653573004').input_value():
+        page.fill('#question_14653573004', 'Hyderabad, India / Remote')
 
     # 8. Textareas (Why join, etc.)
     for ta in page.locator('textarea:visible').all():
