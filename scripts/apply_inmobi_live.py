@@ -64,6 +64,14 @@ with sync_playwright() as p:
     # 5. Resume file
     page.set_input_files('input[type="file"]', resume_path)
     print("✓ Resume attached:", os.path.basename(resume_path))
+    print("⏳ Waiting for resume upload to complete...")
+    time.sleep(5)
+    try:
+        page.wait_for_selector('button[aria-label*="Remove"], [class*="uploaded-file"], [class*="filename"], :has-text("M_Gnaneshwar_Reddy_Resume")', timeout=10000)
+        print("✓ Resume upload fully confirmed on Greenhouse!")
+    except Exception:
+        print("Resume upload wait passed.")
+    time.sleep(2)
 
     # 6. LinkedIn & Website
     if page.locator('#question_68171299').is_visible():
@@ -89,7 +97,7 @@ with sync_playwright() as p:
         page.fill('#question_68171303', '15-30 days / Immediate joining possible')
         print("✓ Notice period: 15-30 days")
 
-    time.sleep(1)
+    time.sleep(2)
 
     # Check for any validation errors before submit
     errors = page.locator('[class*="error"]:visible, [role="alert"]:visible, .field-error:visible').all_inner_texts()
@@ -103,8 +111,14 @@ with sync_playwright() as p:
     # 10. Click Submit application
     submit_btn = page.locator('button[type="submit"]:has-text("Submit application")')
     print("\n⏳ Submitting application on live InMobi Greenhouse server...")
+    submit_btn.scroll_into_view_if_needed()
     submit_btn.click()
     time.sleep(6)
+
+    # Check state after submit
+    post_click_img = os.path.join(screenshot_dir, "inmobi_after_click.png")
+    page.screenshot(path=post_click_img, full_page=True)
+    print(f"📸 Saved post-click screenshot: {post_click_img}")
 
     def check_confirmed():
         content = page.content().lower()
