@@ -34,6 +34,60 @@ chmod +x setup.sh
 
 ---
 
+## 👤 Replicating the Flow for Another Person on Another Laptop
+
+To deploy this exact autonomous job application orchestration flow for **another candidate** on a new laptop where **Google Antigravity** is already installed:
+
+### Step 1: Copy / Clone the Project to the New Laptop
+* **Via GitHub:**
+  ```bash
+  git clone https://github.com/<YOUR_GITHUB_USERNAME>/paperclip-job-agent.git
+  cd paperclip-job-agent
+  ```
+* **Or via AirDrop / USB / Google Drive:**
+  Simply copy the entire `paperclip-job-agent` directory to the new laptop's Antigravity scratch workspace directory (e.g. `~/.gemini/antigravity/scratch/paperclip-job-agent`).
+
+---
+
+### Step 2: Run the 1-Click Setup Script
+In the terminal on the new laptop:
+```bash
+chmod +x setup.sh
+./setup.sh
+```
+This automatically sets up Python dependencies and downloads Playwright Chromium headless browsers.
+
+---
+
+### Step 3: Configure for the New Candidate in 60 Seconds
+Run the built-in onboarding wizard:
+```bash
+python3 scripts/init_new_candidate.py
+```
+This interactive script will prompt for:
+1. **Candidate Details:** Full Name, Email, Phone Number, City, State, Country
+2. **Online Links:** LinkedIn URL, Portfolio / GitHub URL
+3. **Job Preferences:** Target Job Titles (e.g., *Frontend Engineer*, *Data Analyst*, *Product Designer*), Years of Experience
+4. **Compensation & Notice:** Current CTC, Expected CTC, Notice Period (e.g., *Immediate / 30 days*)
+5. **Current Employer:** Enter their current company (automatically added to the permanent blacklist so the agent will never apply there!)
+6. **Resume:** Provide the path to the candidate's authentic PDF resume (it copies it automatically to `data/resume.pdf` and locks it)
+7. **Database Reset:** Type `yes` to archive old application history and start with a fresh database (`data/jobs.db`).
+
+*(Alternatively, you can manually replace `data/resume.pdf` and edit `data/profile.json` and `data/job_preferences.json`).*
+
+---
+
+### Step 4: Open in Google Antigravity & Run the Flow
+1. Open Google Antigravity on the new laptop.
+2. Select **Open Folder** and choose the `paperclip-job-agent` directory.
+3. In Antigravity chat, the new user can simply command the agent:
+   * **Job Discovery:** *"Scan all 16 portals for jobs matching my profile in the last 24 hours"*
+   * **Live Application:** *"Start applying to the top matched jobs in real time"*
+   * **Recruiter Outreach:** *"Draft recruiter and design lead pitch emails for my target roles"*
+4. **Live Human-in-the-Loop OTP:** When an ATS like Greenhouse sends an 8-character verification code to the new candidate's email, Antigravity displays the live screenshot and prompts them for the code in chat. Once they reply with the code, Antigravity injects it automatically and confirms submission!
+
+---
+
 ## 🖥️ Running the Platform on Another PC
 
 ### 1. Launch the Live Obsidian SaaS Dashboard

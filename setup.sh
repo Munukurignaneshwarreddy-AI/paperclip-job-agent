@@ -61,11 +61,11 @@ print('✓ Database initialized at:', storage.db_path)
 stats = storage.get_stats()
 print(f'✓ Currently indexed jobs: {stats[\"total_discovered\"]}')
 
-resume_path = 'data/M_Gnaneshwar_Reddy_Resume.pdf'
+resume_path = 'data/resume.pdf' if os.path.exists('data/resume.pdf') else 'data/M_Gnaneshwar_Reddy_Resume.pdf'
 if os.path.exists(resume_path):
     print(f'✓ Authentic resume verified: {resume_path} ({os.path.getsize(resume_path)} bytes)')
 else:
-    print('⚠️ Warning: data/M_Gnaneshwar_Reddy_Resume.pdf not found!')
+    print('⚠️ Note: Please place the candidate resume PDF at data/resume.pdf')
 "
 
 # 6. Copy .env template if not present
